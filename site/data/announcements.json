@@ -1,7 +1,18 @@
 {
   "schema": 1,
-  "generated_at": "2026-11-25T21:48:00.511365Z",
+  "generated_at": "2026-11-30T08:38:37.655129Z",
   "items": [
+    {
+      "kind": "release",
+      "date": "2026-11-30",
+      "published_at": "2026-11-30T05:29:30Z",
+      "product": "Better ESP",
+      "tag": "STABLE",
+      "version": "v3.2",
+      "title": "Better ESP v3.2",
+      "body": "- Record mid-air V cancellation separately from touchdown and retain falling sections. Playback waits for confirmed landing instead of returning to an obsolete airborne point.\r\n- Add route format 7 for cancellation/fall events; continue loading formats 1-6 without guessing missing actions.\r\n- Tighten Odyle approach to a 1.5 m stop and 2 m interaction envelope, with the confirmed Dawn model alias. Ground-node distances are unchanged.\r\n- Land after a bounded one-second F9 search finds no eligible next target, rather than hovering until FP is exhausted.\r\n- Keep no-target landing separate from low-FP recovery: departure after no-target landing uses Minimum FP to take off; depleted-FP recovery uses Resume at FP, while batch pauses retain their timer.\r\n- Add airborne Odyle gathering along routes using XYZ corridor selection, FP recovery and forward rejoin that preserves recorded actions.\r\n- Request landing within 4 m total XYZ distance of the next selected ground node, then wait for Ground before interacting. No separate safe-height check is applied.\r\n- Fix map-created routes oscillating on rejoin after gathering by preserving unknown waypoint height. Do not reject their live nodes using synthetic map Z; recorded routes retain known-height filtering.\r\n- Wait for two seconds of stable Ground before the optional post-gather mount action. Respect recorded C events and avoid duplicate optional toggles.\r\n- Restore optional remount after vanished or partially gathered Odyle and after FP recovery, without requiring a full node-completion count. Recovery and active gathering take priority; recorded flight continuation does not request a ground mount.",
+      "url": "https://github.com/no-square/a2eg/releases/tag/v3.2"
+    },
     {
       "kind": "release",
       "date": "2026-11-25",
