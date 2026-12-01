@@ -1,7 +1,18 @@
 {
   "schema": 1,
-  "generated_at": "2026-11-30T08:38:37.655129Z",
+  "generated_at": "2026-12-01T02:29:57.482990Z",
   "items": [
+    {
+      "kind": "release",
+      "date": "2026-11-30",
+      "published_at": "2026-11-30T11:58:03Z",
+      "product": "Better A2",
+      "tag": "BETA",
+      "version": "v0.0.5-beta.2",
+      "title": "Better A2 v0.0.5-beta.2",
+      "body": "- Gather Along Route now supports selected ground resources and Odyle on map-created and recorded ground/air routes.\r\n- Air corridors use XYZ geometry. Map waypoints retain unknown altitude during node selection and forward rejoin; recorded routes keep their height checks and action boundaries.\r\n- Odyle detours use a 1.5 m approach stop and 2 m interaction envelope. Ground-node interaction remains 4 m; airborne approach to a ground node requests landing within 4 m total XYZ distance and waits for confirmed Ground.\r\n- Route-local FP recovery finishes the active gathering attempt, lands and waits for Resume at FP before restoring the same route/attempt. Minimum takeoff FP does not end recovery. Recovery time is excluded from collection deadlines. No route-to-MOBFARM handoff is introduced.\r\n- Optional post-detour mounting waits for stable Ground and handles missing or partially gathered Odyle. Recorded C suppression and flight-continuation exclusions prevent extra toggles.\r\n- Preserve dedicated air-Gem approach/landing and the existing zonal hybrid F9/MOBFARM controller as separate behavior.",
+      "url": "https://github.com/no-square/bettera2/releases/tag/v0.0.5-beta.2"
+    },
     {
       "kind": "release",
       "date": "2026-11-30",
