@@ -1,7 +1,29 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-01T02:29:57.482990Z",
+  "generated_at": "2026-12-03T15:07:57.138158Z",
   "items": [
+    {
+      "kind": "release",
+      "date": "2026-12-02",
+      "published_at": "2026-12-02T17:26:50Z",
+      "product": "Better ESP",
+      "tag": "STABLE",
+      "version": "a2eg-offsets-2026.12.02.1",
+      "title": "Better ESP a2eg-offsets-2026.12.02.1",
+      "body": "Better ESP a2eg-offsets-2026.12.02.1 is available. Open the release page for details and downloads.",
+      "url": "https://github.com/no-square/a2eg/releases/tag/a2eg-offsets-2026.12.02.1"
+    },
+    {
+      "kind": "release",
+      "date": "2026-12-02",
+      "published_at": "2026-12-02T17:26:00Z",
+      "product": "Better A2",
+      "tag": "BETA",
+      "version": "a2param-beta-2026.12.02.1",
+      "title": "Better A2 a2param-beta-2026.12.02.1",
+      "body": "Better A2 a2param-beta-2026.12.02.1 is available. Open the release page for details and downloads.",
+      "url": "https://github.com/no-square/bettera2/releases/tag/a2param-beta-2026.12.02.1"
+    },
     {
       "kind": "release",
       "date": "2026-11-30",
