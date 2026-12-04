@@ -1,7 +1,18 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-03T15:07:57.138158Z",
+  "generated_at": "2026-12-04T13:27:46.554911Z",
   "items": [
+    {
+      "kind": "release",
+      "date": "2026-12-03",
+      "published_at": "2026-12-03T20:39:54Z",
+      "product": "Better ESP",
+      "tag": "STABLE",
+      "version": "v3.2_SC",
+      "title": "Better ESP v3.2_SC",
+      "body": "Better ESP v3.2_SC is available. Open the release page for details and downloads.",
+      "url": "https://github.com/no-square/a2eg/releases/tag/v3.2_SC"
+    },
     {
       "kind": "release",
       "date": "2026-12-02",
